@@ -12,4 +12,4 @@ YYYY-MM-DD | pillar | topic | hook | CTA#
 2026-11-04 | 2 Research paper | Butilka suvdagi nanoplastik (Qian va b., PNAS 2024) | 1 litr butilka suvda 240 mingta plastik zarra. | 1
 2026-11-11 | 1 Suv qanday tozalanadi | Filtr koʻza: faol koʻmir nimani ushlaydi/ushlamaydi, eski kartrijda bakteriya (Chaidez & Gerba 2004) | Eski filtr suvni tozalamaydi. Aksincha, bakteriya koʻpaytiradi. | 2
 2026-11-18 | 5 Faktlar va layfxaklar | Ertalab kranni oqizish va issiq kran suvini ichmaslik (qoʻrgʻoshin, EPA) | Ertalabki birinchi stakan kran suvini ichmang. | 3
-2026-11-25 | 3 Suvni isrof qilmaslik | Kiyimning yashirin suvi: paxta suv izi (futbolka ~2700 L, jinsi ~7500 L), Orol, kiyimni uzoqroq kiyish (WRAP) | Bitta jinsi shimga 7 500 litr suv ketgan. | 4
+2026-11-25 | 1 Suv qanday tozalanadi | Suv yumshatgich: ion almashinuvi, tuz bilan regeneratsiya, natriy qoʻshilishi (NDSU), bitta kranni yumshatmaslik | Suv yumshatgich suvni tozalamaydi. | 4

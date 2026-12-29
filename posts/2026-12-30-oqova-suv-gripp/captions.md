@@ -6,7 +6,7 @@ Eng koʻp beriladigan savol: «Unda kimning kasalligini bilib olishadimi?» Yoʻ
 
 Qiziq bir muammo ham bor: yomgʻir yoqqanda yoki qor eriganda oqova suyulib ketadi va virus kamaygandek koʻrinadi. Olimlar buni qanday hal qiladi deng? Qalampirdagi virus bilan (PMMoV). U odamga zarar qilmaydi, lekin qalampir yeganimiz uchun oqovada doim bor. Uning miqdoriga qarab «bugun suv qanchalik suyuq» ekanini hisoblashadi 🌶️ Toshkentdagi sinovda ham aynan shu usul ishlatilgan.
 
-Yana bitta gap: Toshkent tajribasida bir tahlil 1000 kishiga hisoblaganda taxminan 11 sentga tushgan. Har bir bemorni alohida tekshirishdan ancha arzon ekan.
+Yana bitta gap: Toshkent tajribasida bir tahlilning sarf materiallari 1000 kishiga hisoblaganda taxminan 11 sent boʻlgan. Har bir bemorni alohida tekshirishdan ancha arzon ekan.
 
 Sizningcha, bizda oqova suv natijalarini ob-havo kabi har hafta ochiq eʼlon qilish kerakmi?
 

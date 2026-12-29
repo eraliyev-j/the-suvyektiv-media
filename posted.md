@@ -15,3 +15,4 @@ YYYY-MM-DD | pillar | topic | hook | CTA#
 2026-11-25 | 1 Suv qanday tozalanadi | Suv yumshatgich: ion almashinuvi, tuz bilan regeneratsiya, natriy qoʻshilishi (NDSU), bitta kranni yumshatmaslik | Suv yumshatgich suvni tozalamaydi. | 4
 2026-12-02 | 2 Research paper | Dush boshi va tish choʻtkasidagi 614 xil bakteriofag (Huttelmaier, Hartmann va b., Frontiers in Microbiomes 2024) | Dush boshingizda 600 dan ortiq virus yashaydi. | 1
 2026-12-09 | 3 Suvni isrof qilmaslik | Idishni qoʻlda yuvish vs mashina: 103 L vs 15 L (Stamminger va b., Bonn), ochiq kran, ikki tos usuli | Idishni qoʻlda yuvsangiz, 7 barobar koʻp suv ketadi. | 2
+2026-12-30 | 4 Suv va oqova suv boshqaruvi | Oqova suv epidemiologiyasi: gripp 1 hafta oldin (Murakami va b., Water and Environment Journal 2026), London polio 2022, Toshkent monitoringi | Kanalizatsiya gripp kelishini bir hafta oldin biladi. | 3
